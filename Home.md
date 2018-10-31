@@ -1,1 +1,1 @@
-Confix 2018 Manuscript
+[Manuscript](https://github.com/thwak/confix2018result/wiki/confix.pdf)
